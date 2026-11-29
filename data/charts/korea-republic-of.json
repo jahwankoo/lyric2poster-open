@@ -2,56 +2,56 @@
  "chart_id": "korea-republic-of",
  "label": "Top tracks: Korea, Republic of",
  "source": "lastfm",
- "fetched_at": "2026-11-28T02:01:43+00:00",
+ "fetched_at": "2026-11-29T00:41:40+00:00",
  "tracks": [
   {
    "rank": 1,
    "title": "NEON",
    "artist": "A2O LITE",
-   "listeners": 141,
+   "listeners": 143,
    "url": "https://www.last.fm/music/A2O+LITE/_/NEON"
   },
   {
    "rank": 2,
    "title": "체포하겠어",
    "artist": "ILLIT",
-   "listeners": 130,
+   "listeners": 123,
    "url": "https://www.last.fm/music/ILLIT/_/%EC%B2%B4%ED%8F%AC%ED%95%98%EA%B2%A0%EC%96%B4"
   },
   {
    "rank": 3,
    "title": "Nicole Kidman",
    "artist": "ADÉLA",
-   "listeners": 115,
+   "listeners": 114,
    "url": "https://www.last.fm/music/AD%C3%89LA/_/Nicole+Kidman"
   },
   {
    "rank": 4,
    "title": "IT'S ME",
    "artist": "ILLIT",
-   "listeners": 111,
+   "listeners": 110,
    "url": "https://www.last.fm/music/ILLIT/_/IT%27S+ME"
   },
   {
    "rank": 5,
    "title": "WITH",
    "artist": "RESCENE",
-   "listeners": 107,
+   "listeners": 106,
    "url": "https://www.last.fm/music/RESCENE/_/WITH"
   },
   {
    "rank": 6,
-   "title": "Lemonade",
-   "artist": "aespa",
+   "title": "REDRED",
+   "artist": "CORTIS",
    "listeners": 100,
-   "url": "https://www.last.fm/music/aespa/_/Lemonade"
+   "url": "https://www.last.fm/music/CORTIS/_/REDRED"
   },
   {
    "rank": 7,
-   "title": "REDRED",
-   "artist": "CORTIS",
-   "listeners": 98,
-   "url": "https://www.last.fm/music/CORTIS/_/REDRED"
+   "title": "Lemonade",
+   "artist": "aespa",
+   "listeners": 99,
+   "url": "https://www.last.fm/music/aespa/_/Lemonade"
   },
   {
    "rank": 8,
@@ -62,297 +62,297 @@
   },
   {
    "rank": 9,
-   "title": "Ditto",
-   "artist": "NewJeans",
-   "listeners": 89,
-   "url": "https://www.last.fm/music/NewJeans/_/Ditto"
-  },
-  {
-   "rank": 10,
-   "title": "AHH YEA",
-   "artist": "Playboi Carti",
-   "listeners": 87,
-   "url": "https://www.last.fm/music/Playboi+Carti/_/AHH+YEA"
-  },
-  {
-   "rank": 11,
-   "title": "Earrings",
-   "artist": "Malcolm Todd",
-   "listeners": 84,
-   "url": "https://www.last.fm/music/Malcolm+Todd/_/Earrings"
-  },
-  {
-   "rank": 12,
-   "title": "404 (New Era)",
-   "artist": "KiiiKiii",
-   "listeners": 84,
-   "url": "https://www.last.fm/music/KiiiKiii/_/404+(New+Era)"
-  },
-  {
-   "rank": 13,
-   "title": "stupid song",
-   "artist": "Olivia Rodrigo",
-   "listeners": 82,
-   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song"
-  },
-  {
-   "rank": 14,
    "title": "the cure",
    "artist": "Olivia Rodrigo",
-   "listeners": 81,
+   "listeners": 85,
    "url": "https://www.last.fm/music/Olivia+Rodrigo/_/the+cure"
   },
   {
-   "rank": 15,
+   "rank": 10,
+   "title": "404 (New Era)",
+   "artist": "KiiiKiii",
+   "listeners": 85,
+   "url": "https://www.last.fm/music/KiiiKiii/_/404+(New+Era)"
+  },
+  {
+   "rank": 11,
+   "title": "Ditto",
+   "artist": "NewJeans",
+   "listeners": 81,
+   "url": "https://www.last.fm/music/NewJeans/_/Ditto"
+  },
+  {
+   "rank": 12,
    "title": "Looks Can Kill",
    "artist": "IVE",
    "listeners": 81,
    "url": "https://www.last.fm/music/IVE/_/Looks+Can+Kill"
   },
   {
-   "rank": 16,
-   "title": "Magnetic",
+   "rank": 13,
+   "title": "LOVE ATTACK",
+   "artist": "RESCENE",
+   "listeners": 80,
+   "url": "https://www.last.fm/music/RESCENE/_/LOVE+ATTACK"
+  },
+  {
+   "rank": 14,
+   "title": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "listeners": 80,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song"
+  },
+  {
+   "rank": 15,
+   "title": "NOT CUTE ANYMORE",
    "artist": "ILLIT",
-   "listeners": 81,
-   "url": "https://www.last.fm/music/ILLIT/_/Magnetic"
+   "listeners": 80,
+   "url": "https://www.last.fm/music/ILLIT/_/NOT+CUTE+ANYMORE"
+  },
+  {
+   "rank": 16,
+   "title": "Out Of My Mind",
+   "artist": "Kanye West",
+   "listeners": 80,
+   "url": "https://www.last.fm/music/Kanye+West/_/Out+Of+My+Mind"
   },
   {
    "rank": 17,
-   "title": "No Surprises",
-   "artist": "Radiohead",
-   "listeners": 81,
-   "url": "https://www.last.fm/music/Radiohead/_/No+Surprises"
+   "title": "Ain't In LA",
+   "artist": "ADÉLA",
+   "listeners": 78,
+   "url": "https://www.last.fm/music/AD%C3%89LA/_/Ain%27t+In+LA"
   },
   {
    "rank": 18,
    "title": "All I Want for Christmas Is You",
    "artist": "Mariah Carey",
-   "listeners": 80,
+   "listeners": 78,
    "url": "https://www.last.fm/music/Mariah+Carey/_/All+I+Want+for+Christmas+Is+You"
   },
   {
    "rank": 19,
-   "title": "Creep",
-   "artist": "Radiohead",
-   "listeners": 80,
-   "url": "https://www.last.fm/music/Radiohead/_/Creep"
+   "title": "Deja Vu",
+   "artist": "RESCENE",
+   "listeners": 77,
+   "url": "https://www.last.fm/music/RESCENE/_/Deja+Vu"
   },
   {
    "rank": 20,
-   "title": "NOT CUTE ANYMORE",
-   "artist": "ILLIT",
-   "listeners": 79,
-   "url": "https://www.last.fm/music/ILLIT/_/NOT+CUTE+ANYMORE"
+   "title": "Earrings",
+   "artist": "Malcolm Todd",
+   "listeners": 77,
+   "url": "https://www.last.fm/music/Malcolm+Todd/_/Earrings"
   },
   {
    "rank": 21,
-   "title": "LOVE ATTACK",
-   "artist": "RESCENE",
-   "listeners": 78,
-   "url": "https://www.last.fm/music/RESCENE/_/LOVE+ATTACK"
+   "title": "No Surprises",
+   "artist": "Radiohead",
+   "listeners": 76,
+   "url": "https://www.last.fm/music/Radiohead/_/No+Surprises"
   },
   {
    "rank": 22,
-   "title": "Ain't In LA",
-   "artist": "ADÉLA",
-   "listeners": 74,
-   "url": "https://www.last.fm/music/AD%C3%89LA/_/Ain%27t+In+LA"
+   "title": "Magnetic",
+   "artist": "ILLIT",
+   "listeners": 76,
+   "url": "https://www.last.fm/music/ILLIT/_/Magnetic"
   },
   {
    "rank": 23,
+   "title": "Creep",
+   "artist": "Radiohead",
+   "listeners": 75,
+   "url": "https://www.last.fm/music/Radiohead/_/Creep"
+  },
+  {
+   "rank": 24,
+   "title": "AHH YEA",
+   "artist": "Playboi Carti",
+   "listeners": 74,
+   "url": "https://www.last.fm/music/Playboi+Carti/_/AHH+YEA"
+  },
+  {
+   "rank": 25,
    "title": "Melatonin",
    "artist": "Tinashe",
    "listeners": 73,
    "url": "https://www.last.fm/music/Tinashe/_/Melatonin"
   },
   {
-   "rank": 24,
-   "title": "See You Again (feat. Kali Uchis)",
-   "artist": "Tyler, The Creator",
-   "listeners": 73,
-   "url": "https://www.last.fm/music/Tyler,+The+Creator/_/See+You+Again+(feat.+Kali+Uchis)"
-  },
-  {
-   "rank": 25,
+   "rank": 26,
    "title": "Pink + White",
    "artist": "Frank Ocean",
    "listeners": 73,
    "url": "https://www.last.fm/music/Frank+Ocean/_/Pink+%252B+White"
   },
   {
-   "rank": 26,
-   "title": "DEPENDS",
-   "artist": "XG",
-   "listeners": 72,
-   "url": "https://www.last.fm/music/XG/_/DEPENDS"
-  },
-  {
    "rank": 27,
-   "title": "Deja Vu",
-   "artist": "RESCENE",
-   "listeners": 71,
-   "url": "https://www.last.fm/music/RESCENE/_/Deja+Vu"
+   "title": "Oh Yeah?",
+   "artist": "Steve Lacy",
+   "listeners": 70,
+   "url": "https://www.last.fm/music/Steve+Lacy/_/Oh+Yeah%3F"
   },
   {
    "rank": 28,
-   "title": "Last Christmas",
-   "artist": "Wham!",
-   "listeners": 70,
-   "url": "https://www.last.fm/music/Wham%21/_/Last+Christmas"
-  },
-  {
-   "rank": 29,
-   "title": "기립 (GiiiRIP)",
-   "artist": "Bigbang",
-   "listeners": 69,
-   "url": "https://www.last.fm/music/Bigbang/_/%EA%B8%B0%EB%A6%BD+(GiiiRIP)"
-  },
-  {
-   "rank": 30,
    "title": "너",
    "artist": "SYSTEM SEOUL",
    "listeners": 67,
    "url": "https://www.last.fm/music/SYSTEM+SEOUL/_/%EB%84%88"
   },
   {
-   "rank": 31,
-   "title": "Oh Yeah?",
-   "artist": "Steve Lacy",
+   "rank": 29,
+   "title": "See You Again (feat. Kali Uchis)",
+   "artist": "Tyler, The Creator",
    "listeners": 67,
-   "url": "https://www.last.fm/music/Steve+Lacy/_/Oh+Yeah%3F"
+   "url": "https://www.last.fm/music/Tyler,+The+Creator/_/See+You+Again+(feat.+Kali+Uchis)"
+  },
+  {
+   "rank": 30,
+   "title": "Blue Valentine",
+   "artist": "NMIXX",
+   "listeners": 65,
+   "url": "https://www.last.fm/music/NMIXX/_/Blue+Valentine"
+  },
+  {
+   "rank": 31,
+   "title": "DEPENDS",
+   "artist": "XG",
+   "listeners": 64,
+   "url": "https://www.last.fm/music/XG/_/DEPENDS"
   },
   {
    "rank": 32,
    "title": "KISS N TELL",
    "artist": "aespa",
-   "listeners": 66,
+   "listeners": 64,
    "url": "https://www.last.fm/music/aespa/_/KISS+N+TELL"
   },
   {
    "rank": 33,
-   "title": "Pop",
-   "artist": "ILLIT",
-   "listeners": 63,
-   "url": "https://www.last.fm/music/ILLIT/_/Pop"
+   "title": "hate that i made you love me",
+   "artist": "Ariana Grande",
+   "listeners": 64,
+   "url": "https://www.last.fm/music/Ariana+Grande/_/hate+that+i+made+you+love+me"
   },
   {
    "rank": 34,
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "listeners": 63,
-   "url": "https://www.last.fm/music/Tate+McRae/_/Housewife"
+   "title": "Whiplash",
+   "artist": "aespa",
+   "listeners": 64,
+   "url": "https://www.last.fm/music/aespa/_/Whiplash"
   },
   {
    "rank": 35,
-   "title": "RUDE!",
-   "artist": "Hearts2Hearts",
-   "listeners": 63,
-   "url": "https://www.last.fm/music/Hearts2Hearts/_/RUDE%21"
-  },
-  {
-   "rank": 36,
-   "title": "Blue Valentine",
-   "artist": "NMIXX",
-   "listeners": 63,
-   "url": "https://www.last.fm/music/NMIXX/_/Blue+Valentine"
-  },
-  {
-   "rank": 37,
-   "title": "Crazy For You",
-   "artist": "Lana Del Rey",
-   "listeners": 63,
-   "url": "https://www.last.fm/music/Lana+Del+Rey/_/Crazy+For+You"
-  },
-  {
-   "rank": 38,
    "title": "연애의 조건 (Love Options)",
    "artist": "베스티",
    "listeners": 62,
    "url": "https://www.last.fm/music/%EB%B2%A0%EC%8A%A4%ED%8B%B0/_/%EC%97%B0%EC%95%A0%EC%9D%98+%EC%A1%B0%EA%B1%B4+(Love+Options)"
   },
   {
-   "rank": 39,
-   "title": "505",
-   "artist": "Arctic Monkeys",
+   "rank": 36,
+   "title": "Housewife",
+   "artist": "Tate McRae",
    "listeners": 62,
-   "url": "https://www.last.fm/music/Arctic+Monkeys/_/505"
+   "url": "https://www.last.fm/music/Tate+McRae/_/Housewife"
+  },
+  {
+   "rank": 37,
+   "title": "Last Christmas",
+   "artist": "Wham!",
+   "listeners": 62,
+   "url": "https://www.last.fm/music/Wham%21/_/Last+Christmas"
+  },
+  {
+   "rank": 38,
+   "title": "Godspeed!",
+   "artist": "혁오",
+   "listeners": 62,
+   "url": "https://www.last.fm/music/%ED%98%81%EC%98%A4/_/Godspeed%21"
+  },
+  {
+   "rank": 39,
+   "title": "RUDE!",
+   "artist": "Hearts2Hearts",
+   "listeners": 61,
+   "url": "https://www.last.fm/music/Hearts2Hearts/_/RUDE%21"
   },
   {
    "rank": 40,
-   "title": "Duvet",
-   "artist": "bôa",
-   "listeners": 62,
-   "url": "https://www.last.fm/music/b%C3%B4a/_/Duvet"
+   "title": "Heavy Serenade",
+   "artist": "NMIXX",
+   "listeners": 61,
+   "url": "https://www.last.fm/music/NMIXX/_/Heavy+Serenade"
   },
   {
    "rank": 41,
-   "title": "hate that i made you love me",
-   "artist": "Ariana Grande",
+   "title": "BIRDS OF A FEATHER",
+   "artist": "Billie Eilish",
    "listeners": 61,
-   "url": "https://www.last.fm/music/Ariana+Grande/_/hate+that+i+made+you+love+me"
+   "url": "https://www.last.fm/music/Billie+Eilish/_/BIRDS+OF+A+FEATHER"
   },
   {
    "rank": 42,
-   "title": "Whiplash",
-   "artist": "aespa",
+   "title": "jellyous",
+   "artist": "ILLIT",
    "listeners": 61,
-   "url": "https://www.last.fm/music/aespa/_/Whiplash"
+   "url": "https://www.last.fm/music/ILLIT/_/jellyous"
   },
   {
    "rank": 43,
-   "title": "Angel Bite",
-   "artist": "TOMORROW X TOGETHER",
-   "listeners": 60,
-   "url": "https://www.last.fm/music/TOMORROW+X+TOGETHER/_/Angel+Bite"
-  },
-  {
-   "rank": 44,
-   "title": "Attention",
-   "artist": "NewJeans",
-   "listeners": 60,
-   "url": "https://www.last.fm/music/NewJeans/_/Attention"
-  },
-  {
-   "rank": 45,
-   "title": "ETA",
-   "artist": "NewJeans",
-   "listeners": 60,
-   "url": "https://www.last.fm/music/NewJeans/_/ETA"
-  },
-  {
-   "rank": 46,
    "title": "Drowning",
    "artist": "WOODZ",
-   "listeners": 60,
+   "listeners": 61,
    "url": "https://www.last.fm/music/WOODZ/_/Drowning"
   },
   {
-   "rank": 47,
-   "title": "Go Easy",
-   "artist": "Dua Lipa",
+   "rank": 44,
+   "title": "Billyeoon Goyangi (Do the Dance)",
+   "artist": "ILLIT",
    "listeners": 60,
-   "url": "https://www.last.fm/music/Dua+Lipa/_/Go+Easy"
+   "url": "https://www.last.fm/music/ILLIT/_/Billyeoon+Goyangi+(Do+the+Dance)"
+  },
+  {
+   "rank": 45,
+   "title": "Pop",
+   "artist": "ILLIT",
+   "listeners": 59,
+   "url": "https://www.last.fm/music/ILLIT/_/Pop"
+  },
+  {
+   "rank": 46,
+   "title": "Duvet",
+   "artist": "bôa",
+   "listeners": 59,
+   "url": "https://www.last.fm/music/b%C3%B4a/_/Duvet"
+  },
+  {
+   "rank": 47,
+   "title": "Attention",
+   "artist": "NewJeans",
+   "listeners": 58,
+   "url": "https://www.last.fm/music/NewJeans/_/Attention"
   },
   {
    "rank": 48,
-   "title": "SUN KISS",
-   "artist": "Tuide",
-   "listeners": 59,
-   "url": "https://www.last.fm/music/Tuide/_/SUN+KISS"
+   "title": "expectations (feat. Chappell Roan)",
+   "artist": "Olivia Rodrigo",
+   "listeners": 58,
+   "url": "https://www.last.fm/music/Olivia+Rodrigo/_/expectations+(feat.+Chappell+Roan)"
   },
   {
    "rank": 49,
-   "title": "BAD",
-   "artist": "ATEEZ",
-   "listeners": 59,
-   "url": "https://www.last.fm/music/ATEEZ/_/BAD"
+   "title": "SUN KISS",
+   "artist": "Tuide",
+   "listeners": 57,
+   "url": "https://www.last.fm/music/Tuide/_/SUN+KISS"
   },
   {
    "rank": 50,
-   "title": "Heavy Serenade",
-   "artist": "NMIXX",
-   "listeners": 59,
-   "url": "https://www.last.fm/music/NMIXX/_/Heavy+Serenade"
+   "title": "You're Under Arrest",
+   "artist": "ILLIT",
+   "listeners": 57,
+   "url": "https://www.last.fm/music/ILLIT/_/You%27re+Under+Arrest"
   }
  ]
 }
